@@ -25,13 +25,13 @@ Okay. They aren't asked frequently but you get the idea. Someone might wanna kno
 - **Does it work with YOURLS installed in both the root folder or in a subfolder?** - It has only been tested installed in the root folder.
 - **Does the redirect conserve any query strings?** - If the ingoing link has query strings, they should be preserved in the outgoing link to the fallback domain. If UTM parameters are set, they will be added to the end of the existing query string.
 - **Does this plugin work with anchor links?** - Yup. If you the ingoing link has an anchor link, it should be preserved at the end of the outgoing link to the fallback domain, after the query string (if any).
-- **What URL characters does it work with?** - It should work with all URLs with both safe and unsafe characters. How it works with non-encoded URLs with other weird characters will depend on your server.
+- **What URL characters does it work with?** - It should work with all URLs with both safe and unsafe characters. How it works with non-encoded URLs with other weird characters will depend on your server. Also, this plugin doesn't modify the YOURLS character set.
 
 ### Functionality
 - **What if I don't want to redirect the hompage?** - Then simply don't move (or rename if you've already moved) the plugin's `index.html` file to your YOURLS root.
 - **Do I have to set a fallback domain in the settings?** - Yes. Without it the plugin won't do anything, even if it's active.
 - **What type of redirect does the plugin use?** - For any redirects to the fallback domain, they will be done via a 301 permanent redirect for the maximum SEO benefit.
-- **What if a URL on my fallback site has the same path as a keyword in YOURLS?** - Then the keyword in YOURLS takes priority. However the cases where that may be an issue are few and far between. 
+- **What if a URL on my fallback site has the same path as a keyword in YOURLS?** - Then the keyword in YOURLS takes priority. However the cases where that may be an issue are few and far between.
 
 ### Other questions 
 - **Are translations available?** - No, only English. But feel free to request the plugin be made translation-compatible.
