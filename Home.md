@@ -3,7 +3,7 @@ Requirements
 1. A working [YOURLS](http://yourls.org/) installation.
 2. This plugin was built on YOURLS v1.7.2. The latest version it has been tested on is YOURLS v1.7.2 It may work on previous or future versions of YOURLS, but it has not been tested nor is it guaranteed. Though given the nature of the code, it is unlikely to create major conflicts.
 3. This plugin is made for PHP 5.4 or greater. It may or may not work on lesser versions.
-4. Your YOURLS service be installed in the root directory. That is it should be installed in "www.sho.rt". Not "www.sho.rt/yourls/" or any other subfolder.
+4. Your YOURLS service needs to be installed in the root directory. That is, it should be installed in "www.sho.rt". Not "www.sho.rt/**yourls**/" or any other subfolder.
 
 FAQ - Frequently Asked Questions
 ------------
