@@ -47,7 +47,7 @@ This plugin will be maintained under the [Semantic Versioning](http://semver.org
 
 License
 ------------
-[MIT License](../blob/master/README.md) - Do whatever you want with it. Just don't try to sue me later. 
+[MIT License](../blob/master/LICENSE) - Do whatever you want with it. Just don't try to sue me later. 
 
 Found the plugin useful?
 ------------
