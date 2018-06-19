@@ -35,6 +35,7 @@ Okay. They aren't asked frequently but you get the idea. Someone might wanna kno
 
 ### Other questions 
 - **Are translations available?** - No, only English. But feel free to request the plugin be made translation-compatible.
+- **If the plugin free?** - Yup, and it always will be.
 
 Versioning
 ------------
