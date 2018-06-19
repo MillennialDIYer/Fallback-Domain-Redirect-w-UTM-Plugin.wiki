@@ -30,6 +30,8 @@ Okay. They aren't asked frequently but you get the idea. Someone might wanna kno
 ### Functionality
 - **What if I don't want to redirect the hompage?** - Then simply don't move (or rename if you've already moved) the plugin's `index.html` file to your YOURLS root.
 - **Do I have to set a fallback domain in the settings?** - Yes. Without it the plugin won't do anything, even if it's active.
+- **What type of redirect does the plugin use?** - For any redirects to the fallback domain, they will be done via a 301 permanent redirect for the maximum SEO benefit.
+- **What if a URL on my fallback site has the same path as a keyword in YOURLS?** - Then the keyword in YOURLS takes priority. However the cases where that may be an issue are few and far between. 
 
 ### Other questions 
 - **Are translations available?** - No, only English. But feel free to request the plugin be made translation-compatible.
