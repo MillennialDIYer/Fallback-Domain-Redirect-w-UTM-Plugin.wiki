@@ -1,2 +1,2 @@
-![](https://i0.wp.com/millennialdiyer.com/wp1/wp-content/uploads/2018/01/cropped-Favicon1_MDWrench_250x250px-1.png?w=15) - Wiki
+![](https://i0.wp.com/millennialdiyer.com/wp1/wp-content/uploads/2018/01/cropped-Favicon1_MDWrench_250x250px-1.png?w=25)
 [MillennialDIYer.com](https://millennialdiyer.com) | [Wiki / FAQ](../wiki) | [Donate](https://millennialdiyer.com/donate/)
