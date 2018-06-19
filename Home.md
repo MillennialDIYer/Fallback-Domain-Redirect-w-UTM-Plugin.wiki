@@ -24,9 +24,9 @@ Okay. They aren't asked frequently, but you get the idea. Someone might wanna kn
 
 ### Compatibility
 - **Does it work with YOURLS installed in both the root folder or in a subfolder?** - Currently, it does not work installed in a subfolder. This plugin is designed to do a quick wildcard redirect. For it to work in a subfolder the subfolder would have to be stripped from the outgoing URL before redirecting. At the time of programming, this wasn't deemed worth the extra effort. Also, plugins like [YOURLS Short Swap URL](https://github.com/gerbz/Yourls-Swap-Short-Url) don't seem to make it work in a subfolder, either.
-- **Does the redirect conserve any query strings?** - If the ingoing link has query strings, they should be preserved in the outgoing link to the fallback domain. If UTM parameters are set, they will be added to the end of the existing query string.
-- **Does this plugin work with anchor links?** - Yup. If you the ingoing link has an anchor link, it should be preserved at the end of the outgoing link to the fallback domain, after the query string (if any).
-- **What URL characters does it work with?** - It should work with all URLs with both safe and unsafe characters. How it works with non-encoded URLs with other weird characters will depend on your server. Also, this plugin doesn't modify the YOURLS character set.
+- **Does the redirect conserve any query strings?** - If the ingoing link has query strings, they should be preserved in the outgoing link to the fallback domain. If UTM parameters are set in the plugin, they will be added to the end of the existing query string.
+- **Does this plugin work with anchor links?** - Yup. If the ingoing link has an anchor link, it should be preserved at the end of the outgoing link to the fallback domain, after the query string (if any).
+- **What URL characters does it work with?** - It should work with all URLs with both safe and unsafe characters. How it works with non-encoded URLs containing other weird characters will depend on your server and site. This plugin will not encode the outgoing URL. Also, this plugin doesn't modify the YOURLS character set used for keywords.
 
 ### Functionality
 - **What if I don't want to redirect the hompage?** - Then simply don't move (or rename if you've already moved) the plugin's `index.html` file to your YOURLS root.
