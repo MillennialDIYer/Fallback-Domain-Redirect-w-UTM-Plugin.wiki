@@ -32,7 +32,7 @@ Okay. They aren't asked frequently but you get the idea. Someone might wanna kno
 - **Do I have to set a fallback domain in the settings?** - Yes. Without it the plugin won't do anything, even if it's active.
 
 ### Other questions 
-- **Are translations available?** - No, only English. But feel free to request it.
+- **Are translations available?** - No, only English. But feel free to request the plugin be made translation-compatible.
 
 Versioning
 ------------
