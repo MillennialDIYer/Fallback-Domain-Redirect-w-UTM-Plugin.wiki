@@ -8,25 +8,6 @@ Requirements
 FAQ - Frequently Asked Questions
 ------------
 Nothing sucks like having to go through the hassle of installing a new program just to find out if it does what you want it to. To help remedy that, here's an overview with potential questions and answers.
-### Troubleshooting
-- **Why doesn't the plugin work?** - This plugin will only work if the plugin is activated in your `/admin/plugins.php` page. It will also not work _unless_ a fallback domain is configured in the plugin settings page (`/admin/plugins.php?page=fallback_url_config`). It will however work regardless of UTM paramters being set or not.
-- **Why doesn't the homepage redirect?** - You probably forgot to move the `index.html` file from the plugin folder to root folder. If that isn't missing, then either the plugin isn't active or the fallback domain hasn't been configured yet.
-
-### UTM Parameters
-- **What's the UTM thingy about?** - The [UTM Parameters](https://support.google.com/analytics/answer/1033863)? It's just for tracking. If you don't have [Google Analytics](https://analytics.google.com/analytics/web/) installed on your fallback domain, don't worry about it. Just leave the field blank. However if you do use Google analytics, you might wanna consider if it could be useful.
-- **Do I need to set the UTM Parameters?** - No, feel free to leave it blank.
-- **Can I use this to set UTM Parameters _without_ setting a fallback domain?** - No, that's not what this plugin is for and wouldn't really make much sense.
-- **Does this plugin add the UTM Source Parameters to the long URLs redirected by YOURLS?** - No, that's not what this plugin is for. This plugin will only add the UTM Source to links redirected to the fallback domain for which no keyword exists, including the homepage. If what you want is to set UTM parameters on your outgoing links, check out the other [YOURLS plugins](https://github.com/YOURLS/YOURLS/wiki/Plugins) for that.
-- **Why would I want to set UTM parameters?** - Basically it's just to let you know how many people are clicking on your fallback domain redirected links. It will distinguish this type of traffic from direct traffic if typed in manually, or from the foreign referrer if the link is placed on another site. In [Google Analytics](https://analytics.google.com/analytics/web/) you'll be able to see that by how many hits your utm_source is getting. If the number is low your links aren't being clicked. If it's high, you know that your fallback domain redirect is worth keeping around.
-- **What UTM Parameters can I set?** - You can set a UTM Source, UTM Medium and UTM Campaign. If all you want is to know how many people have used your redirected short link, just set a UTM Source and leave the rest blank.
-- **Aren't utm_medium and utm_campaign also required?** - They aren't necessary, but they are certainly encouraged. Only utm_source is _truly necessary_. If you feel like the other parameters could provide you insight, use them. If not, either just set a UTM Source or none at all.
-- **What if the URL already had UTM parameters?** - If you have set up UTM parameters in the plugin settings, it will delete any UTM parameters the ingoing link already has before adding yours. If you haven't set up any UTM parameters, it will leave the current  UTM parameters untouched.
-
-### Compatibility
-- **Does it work with YOURLS installed in both the root folder or in a subfolder?** - Currently, it does not work installed in a subfolder. This plugin is designed to do a quick wildcard redirect. For it to work in a subfolder the subfolder would have to be stripped from the outgoing URL before redirecting. At the time of programming, this wasn't deemed worth the extra effort. Also, plugins like [YOURLS Short Swap URL](https://github.com/gerbz/Yourls-Swap-Short-Url) don't seem to make it work in a subfolder, either.
-- **Does the redirect conserve any query strings?** - If the ingoing link has query strings, they should be preserved in the outgoing link to the fallback domain. If UTM parameters are set in the plugin, they will be added to the end of the existing query string.
-- **Does this plugin work with anchor links?** - Yup. If the ingoing link has an anchor link, it should be preserved at the end of the outgoing link to the fallback domain, after the query string (if any).
-- **What URL characters does it work with?** - It should work with all URLs with both safe and unsafe characters. How it works with non-encoded URLs containing other weird characters will depend on your server and site. This plugin will not encode the outgoing URL. Also, this plugin doesn't modify the YOURLS character set used for keywords.
 
 ### Functionality
 - **What if I don't want to redirect the hompage?** - Then simply don't move (or rename if you've already moved) the plugin's `index.html` file to your YOURLS root.
@@ -35,9 +16,29 @@ Nothing sucks like having to go through the hassle of installing a new program j
 - **What if a URL on my fallback site has the same path as a keyword in YOURLS?** - Then the keyword in YOURLS takes priority. However the cases where that may be an issue are few and far between.
 - **And if I type in a URL path that doesn't exist on my fallback domain?** . Then your fallback domain will serve the 404 "Not Found" error message, not your YOURLS domain.
 
+### Compatibility
+- **Does it work with YOURLS installed in both the root folder or in a subfolder?** - Currently, it does not work installed in a subfolder. This plugin is designed to do a quick wildcard redirect. For it to work in a subfolder the subfolder would have to be stripped from the outgoing URL before redirecting. At the time of programming, this wasn't deemed worth the extra effort. Also, plugins like [YOURLS Short Swap URL](https://github.com/gerbz/Yourls-Swap-Short-Url) don't seem to make it work in a subfolder, either.
+- **Does the redirect conserve any query strings?** - If the ingoing link has query strings, they should be preserved in the outgoing link to the fallback domain. If UTM parameters are set in the plugin, they will be added to the end of the existing query string.
+- **Does this plugin work with anchor links?** - Yup. If the ingoing link has an anchor link, it should be preserved at the end of the outgoing link to the fallback domain, after the query string (if any).
+- **What URL characters does it work with?** - It should work with all URLs with both safe and unsafe characters. How it works with non-encoded URLs containing other weird characters will depend on your server and site. This plugin will not encode the outgoing URL. Also, this plugin doesn't modify the YOURLS character set used for keywords.
+
+### UTM Parameters
+- **What's the UTM thingy about?** - The [UTM Parameters](https://support.google.com/analytics/answer/1033863)? It's just for tracking. If you don't have [Google Analytics](https://analytics.google.com/analytics/web/) installed on your fallback domain, don't worry about it. Just leave the fields blank. However if you do use Google analytics, you might wanna consider if it could be useful.
+- **Do I need to set the UTM Parameters?** - No, feel free to leave them blank.
+- **Can I use this to set UTM Parameters _without_ setting a fallback domain?** - No, that's not what this plugin is for and wouldn't really make much sense.
+- **Does this plugin add the UTM Source Parameters to the long URLs redirected by YOURLS?** - No, that's not what this plugin is for. This plugin will only add the UTM Source to links redirected to the fallback domain for which no keyword exists, including the homepage. If what you want is to set UTM parameters on your outgoing links, check out the other [YOURLS plugins](https://github.com/YOURLS/YOURLS/wiki/Plugins) for that.
+- **Why would I want to set UTM parameters?** - Basically it's just to let you know how many people are clicking on your fallback domain redirected links. It will distinguish this type of traffic from direct traffic if typed in manually, or from the foreign referrer if the link is placed on another site. In [Google Analytics](https://analytics.google.com/analytics/web/) you'll be able to see that by how many hits your utm_source is getting. If the number is low your links aren't being clicked. If it's high, you know that your fallback domain redirect is worth keeping around.
+- **What UTM Parameters can I set?** - You can set a UTM Source, UTM Medium and UTM Campaign. If all you want is to know how many people have used your redirected short link, just set a UTM Source and leave the rest blank.
+- **Aren't utm_medium and utm_campaign also required?** - They aren't necessary, but they are certainly encouraged. Only utm_source is _truly necessary_. If you feel like the other parameters could provide you insight, use them. If not, either just set a UTM Source or none at all.
+- **What if the URL already had UTM parameters?** - If you have set up UTM parameters in the plugin settings, it will delete any UTM parameters the ingoing link already has before adding yours. If you haven't set up any UTM parameters, it will leave the current  UTM parameters untouched.
+
+### Troubleshooting
+- **Why doesn't the plugin work?** - This plugin will only work if the plugin is activated in your `/admin/plugins.php` page. It will also not work _unless_ a fallback domain is configured in the plugin settings page (`/admin/plugins.php?page=fallback_url_config`). It will however work regardless of UTM paramters being set or not.
+- **Why doesn't the homepage redirect?** - You probably forgot to move the `index.html` file from the plugin folder to the root folder. If that isn't missing, then either the plugin isn't active or the fallback domain hasn't been configured yet.
+
 ### Other questions 
 - **Are translations available?** - No, only English. But feel free to request the plugin be made translation-compatible.
-- **If the plugin free?** - Yup, and it always will be.
+- **Is the plugin free?** - Yup, and it always will be.
 
 Versioning
 ------------
