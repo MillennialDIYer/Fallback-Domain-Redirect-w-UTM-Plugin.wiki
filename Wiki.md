@@ -7,7 +7,7 @@ Requirements
 
 FAQ - Frequently Asked Questions
 ------------
-Okay. They aren't asked frequently, but you get the idea. Someone might wanna know.
+Nothing sucks like having to go through the hassle of installing a new program just to find out if it does what you want it to. To help remedy that, here's an overview with potential questions and answers.
 ### Troubleshooting
 - **Why doesn't the plugin work?** - This plugin will only work if the plugin is activated in your `/admin/plugins.php` page. It will also not work _unless_ a fallback domain is configured in the plugin settings page (`/admin/plugins.php?page=fallback_url_config`). It will however work regardless of UTM paramters being set or not.
 - **Why doesn't the homepage redirect?** - You probably forgot to move the `index.html` file from the plugin folder to root folder. If that isn't missing, then either the plugin isn't active or the fallback domain hasn't been configured yet.
