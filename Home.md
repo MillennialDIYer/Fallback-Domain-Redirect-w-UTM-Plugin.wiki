@@ -1,4 +1,4 @@
-[![Fallback Domain Redirect with UTM Parameters Plugin](https://millennialdiyer.com/wp1/wp-content/uploads/2018/06/Fallback-Domain-Redirect-with-UTM-Parameters-Title-Thumbnail.jpg)](https://github.com/MillennialDIYer/Fallback-Domain-Redirect-w-UTM-Plugin/)
+[![Fallback Domain Redirect with UTM Parameters Plugin](https://millennialdiyer.com/wp1/wp-content/uploads/2018/06/Fallback-Domain-Redirect-with-UTM-Parameters-Title-Thumbnail.jpg#2)](https://github.com/MillennialDIYer/Fallback-Domain-Redirect-w-UTM-Plugin/)
 
 Requirements
 ------------
