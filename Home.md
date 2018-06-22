@@ -46,11 +46,10 @@ Nothing sucks like having to go through the hassle of installing a new program j
 
 Versioning
 ------------
-This plugin is maintained under the [Semantic Versioning](http://semver.org/) principles, to the extent possible. Releases are numbered with the following format: `<major>.<minor>.<patch>` and the following guidelines:
+This plugin is maintained under the following guidelines, to the extent possible. Releases are numbered with the following format: `<major>.<minor>`.
 
-- Breaking backward-compatibility bumps the major version (and resets the minor and patch).
-- New additions without breaking backward-compatibility bumps the minor version (and resets the patch).
-- Bug fixes and misc changes bumps the patch version.
+- Major updates and new additions bump the major version (and resets the minor).
+- Bug fixes and miscellaneous changes bump the minor version.
 
 License
 ------------
