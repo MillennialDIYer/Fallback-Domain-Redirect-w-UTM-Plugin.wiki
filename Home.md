@@ -7,7 +7,7 @@ Requirements
 1. A working [YOURLS](http://yourls.org/) installation.
 2. This plugin was built on YOURLS v1.7.2. The latest version it has been tested on is YOURLS v1.7.2 It may work on previous or future versions, but it has not been tested nor is it guaranteed. Though given the nature of the code, it is unlikely to create major conflicts.
 3. This plugin is made for PHP 5.4 or greater. It may or may not work on lesser versions.
-4.Your YOURLS service needs to be installed in the root directory. That is, it should be installed in "www.sho.rt". Not "www.sho.rt/**yourls**/" or any other subfolder.
+4. Your YOURLS service needs to be installed in the root directory. That is, it should be installed in "www.sho.rt". Not "www.sho.rt/**yourls**/" or any other subfolder.
 
 FAQ - Frequently Asked Questions
 ------------
@@ -21,10 +21,10 @@ Nothing sucks like having to go through the hassle of installing a new program j
 - **And if I type in a URL path that doesn't exist on my fallback domain?** . Then your fallback domain will serve the 404 "Not Found" error message, not your YOURLS domain.
 
 ### Compatibility
-- **Does it work with YOURLS installed in both the root folder or in a subfolder?** - Currently, it does not work installed in a subfolder. This plugin is designed to do a quick wildcard redirect. For it to work in a subfolder, the YOURLS subfolder would have to be stripped from the outgoing URL before redirecting. At the time of programming, this wasn't deemed worth the extra effort. Also, plugins like [YOURLS Short Swap URL](https://github.com/gerbz/Yourls-Swap-Short-Url) don't seem to make it work in a subfolder, either.
+- **Does it work with YOURLS installed in both the root folder or in a subfolder?** - Currently, it does not work installed in a subfolder. This plugin is designed to do a quick wildcard redirect. For it to work in a subfolder, the YOURLS subfolder would have to be selectively stripped from the outgoing URL before redirecting. At the time of programming, this wasn't deemed worth the extra effort. Also, plugins like [YOURLS Short Swap URL](https://github.com/gerbz/Yourls-Swap-Short-Url) don't seem to make it work in a subfolder, either.
 - **Does the redirect conserve any query strings?** - If the ingoing link has query strings, they are preserved in the outgoing redirect to the fallback domain. If UTM parameters are set in the plugin, they will be added to the end of the existing query string.
 - **Does this plugin work with anchor links?** - Yup. If the ingoing link has an anchor link, it should be preserved at the end of the outgoing link to the fallback domain, after the query string (if any).
-- **What URL characters does it work with?** - It should work with all URLs with both safe and unsafe characters. How it works with non-encoded URLs containing other weird characters will depend on your server and site. This plugin will not encode the outgoing URL. Also, this plugin doesn't modify the YOURLS character set used for keywords.
+- **What URL characters does it work with?** - It should work with all URLs with both safe and unsafe characters. How it works with non-encoded URLs containing other weird characters will depend on your server and site. This plugin will not encode the outgoing URL. Also, this plugin does not modify the YOURLS character set used for keywords.
 
 ### UTM Parameters
 - **What's the UTM thingy about?** - The [UTM Parameters](https://support.google.com/analytics/answer/1033863)? It's just for tracking. If you don't have [Google Analytics](https://analytics.google.com/analytics/web/) installed on your fallback domain, don't worry about it. Just leave the fields blank. Nonetheless, if you do use Google analytics, you might wanna consider if it could be useful.
@@ -37,18 +37,18 @@ Nothing sucks like having to go through the hassle of installing a new program j
 - **What if the URL already had UTM parameters?** - If you have set up UTM parameters in the plugin settings, it will delete any UTM parameters the ingoing link already has before adding yours. If you haven't set up any UTM parameters, it will leave the current  UTM parameters untouched.
 
 ### Troubleshooting
-- **Why doesn't the plugin work?** - This plugin will only work if the plugin is activated in your `/admin/plugins.php` page. It will also not work _unless_ a fallback domain is configured in the plugin settings page (`/admin/plugins.php?page=fallback_url_config`). It will however work regardless of UTM paramters being set or not.
+- **Why doesn't the plugin work?** - This plugin will only work if the plugin is activated in your `/admin/plugins.php` page. It will also not work _unless_ a fallback domain is configured in the plugin settings page (`/admin/plugins.php?page=fallback_url_config`). It will however work regardless of UTM parameters being set or not.
 - **Why doesn't the homepage redirect?** - You probably forgot to move the `index.html` file from the plugin folder to the root folder. If that isn't missing, then either the plugin isn't active or the fallback domain hasn't been configured yet.
 
 ### Other questions 
 - **Are translations available?** - No, only English. But if you are willing to translate it, feel free to request the plugin be made translation-compatible.
-- **Is the plugin free?** - Yup, and it always will be.
+- **Is the plugin free?** - Yup. It's free and open-source, and it always will be.
 
 Versioning
 ------------
 This plugin is maintained under the following guidelines, to the extent possible. Releases are numbered with the following format: `<major>.<minor>`.
 
-- Major updates and new additions bump the major version (and resets the minor).
+- Major feature updates or changes bump the major version (and resets the minor).
 - Bug fixes and miscellaneous changes bump the minor version.
 
 License
