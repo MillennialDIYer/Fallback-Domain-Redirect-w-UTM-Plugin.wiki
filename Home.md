@@ -1,4 +1,4 @@
-[![Fallback Domain Redirect with UTM Parameters Plugin](https://millennialdiyer.com/wp1/wp-content/uploads/2018/06/Fallback-Domain-Redirect-with-UTM-Parameters-Title-Thumbnail.jpg#2)](https://github.com/MillennialDIYer/Fallback-Domain-Redirect-w-UTM-Plugin/)
+[![Fallback Domain Redirect with UTM Parameters Plugin](https://millennialdiyer.com/wp1/wp-content/uploads/2018/06/Fallback-Domain-Redirect-with-UTM-Parameters-Title-Thumbnail.jpg)](https://github.com/MillennialDIYer/Fallback-Domain-Redirect-w-UTM-Plugin/)
 
 Here are a few details on this plugin, should you have any questions about what it does or needs to work. If there is anything else you'd like to know that isn't answered here, feel free to [contact](https://millennialdiyer.com/contact/) me.
 
